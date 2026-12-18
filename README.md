@@ -6,4 +6,11 @@
 
 完整解压 ZIP，然后双击 `CodeSpirit-M-Arcade-v9.exe`。不要下载 GitHub 自动生成的 `Source code (zip)`，它不是运行包。
 
-音视频下载和转换功能需要另装 FFmpeg 和 yt-dlp，获取方式见压缩包内的 `README.txt`。
+## 可选依赖：音视频下载与转换
+
+运行工具箱本身不需要安装这些依赖。使用相关音视频功能时，再按需下载：
+
+- [FFmpeg 官方下载页](https://ffmpeg.org/download.html#build-windows)：选择 Windows 预编译版本，把 `ffmpeg.exe` 和 `ffprobe.exe` 放在解压目录的 `tools/ffmpeg/bin/` 下。
+- [yt-dlp 官方发布页](https://github.com/yt-dlp/yt-dlp/releases/latest)：在 Assets 下载 `yt-dlp.exe`，放在解压目录的 `tools/yt-dlp/` 下。
+
+如果这些子目录不存在，先手动创建。
